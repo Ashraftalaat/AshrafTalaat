@@ -7,14 +7,18 @@
 
 State Management: ⚡ Provider, 🧩 GetX, 🧊 Bloc-Cubit
 
-Backend & DB: 🐘 PHP, 🐬 MySQL, 🔥 Firebase, 💾 SQLite
+Backend & DB: 🐘 PHP, 🐬 MySQL, 🔥 Firebase, 💾 SQLite , 🗄️ Hive
 
 
 DevOps & Tools: 🐙 Git, 
 
-🚀 GitHub Actions,
+🏗️ Clean Architecture & Design Patterns
 
-📦 Firebase
+🧪 Unit Testing & Quality Assurance
+
+⚡ CI/CD Pipeline & Automation Workflow
+
+🚀 GitHub Actions,
 
 ​🚀 Key Projects
 
